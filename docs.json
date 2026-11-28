@@ -1,0 +1,10 @@
+{
+  "name": "mx-provider-split",
+  "description": "Crystal command line tool and library: split a contact list by mail provider (Google, Microsoft, gateway, other) from the MX host you looked up.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
