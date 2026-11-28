@@ -1,0 +1,10 @@
+name: mx-provider-split
+version: 1.0.0
+description: Split a contact list by mail provider (Google, Microsoft, security gateway, other) from the MX host you looked up for each address.
+license: MIT
+crystal: ">= 1.10.0"
+authors:
+  - OneGTMLab <account@onegtmlab.dev>
+targets:
+  mx-provider-split:
+    main: src/cli.cr
